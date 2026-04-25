@@ -1,0 +1,56 @@
+la vrm prend tout ton temp vrm pour avoir un truc correct et comme souhaiter
+oui la j'ai lancer myphpadmin et voici le terminal :
+
+= RESTART: C:\Users\aaljene\Downloads\healthai_etl_package\healthai_etl\run_all_etl.py
+[GYM] OK - lues=973 valides=950 invalides=23 doublons=0
+[EXERCISES] OK - lues=30 valides=30 invalides=0 doublons=0
+[GYM] OK - lues=973 valides=950 invalides=23 doublons=0
+[SLEEP] OK - lues=374 valides=374 invalides=0 doublons=0
+[FOOD] OK - lues=651 valides=651 invalides=0 doublons=58
+Objectifs enrichis automatiquement pour les utilisateurs sans objectif actif.
+Photos de progression importees.
+Tous les ETL ont ete executes dans le bon ordre.
+
+et voici ma bdd remplite apres le lancement des etl que j'ai rajouter
+
+
+deja j'ai des truc, deja pour commencer la table utilisateur deja pour commencer la table utilisateur est bien mais tout les utilisateur ont organisation_id = 1 du coup je veux que tu me rajoute 5 autre organisme et que dorainavant tu mettent aleatoirement une de ces 5 id d'organisme pas que 1 et un ature truc c le nom d'utilisateur alors la tu as mis des admin des nom comme user_000001 alors que je veux que la colonne sois plutot pseudonime aux lieu de nom_utilisateur et que ca sois unique comme un @ et pour le nom et prenom tu les a mis en null alors que je veux avoir dans mon code une liste de nom et une autre pour les prenom en piocher aleatoirement et une date de nessance pour avoir aleatoirement entre 18 et 80ans et un mdp aleatoire comme nom + anne de nessance +prenom + un nombre aleatoire puis le hasher et nn pas juste null / ok et la table stp_import c quoi la / et source_donnees c obligatoire ? je connait deja les dataset dans mon dossier /
+et pour la table objectif_utilisateur c bien mais j'aimerais bien avoir un changement par rapport a la colonne commentaire du coup j'aimerais bien avoir un commentaire personaliser a chaque cas du coup on verifie si l'objectif est la perte de poid on cherche l'utilisateur on regarde son poid et ca taille et on trouve son poid parfait et on lui met comme objectif :" atteindre le poid parfait de ... qui seras calculer par rapport aux information" si l'objectif est meintien forme alors on dit garder la meme forme avec un poid de ... et on reseigne le poid actuelle si objectif est someil du coup on regarde son tot de someil actuelle et on met le commentaire : eviter un tot de someil actuelle de ...(qui sera rechercher par rapport a l'utilisateur) et viser un tot de someil de ...(qui est le tot coneiller ) si l'objectif c gain de muscle alors on met le commentaire de pour mon poid de ... rajouter le poid de l'utilisateur, viser une augementation de poid musculaire de ...( une augementation qui est bien par rapport a l'utilisateur en quewtion) .... /pour la table organisation on rjaoute 5 organisme et leur rajouter des image_path qui sont ceux la :C:\Users\aaljene\Downloads\healthai_etl_package\data\organisme\organisme1.jpg
+C:\Users\aaljene\Downloads\healthai_etl_package\data\organisme\organisme2.jpg
+C:\Users\aaljene\Downloads\healthai_etl_package\data\organisme\organisme3.jpg
+C:\Users\aaljene\Downloads\healthai_etl_package\data\organisme\organisme4.jpg
+C:\Users\aaljene\Downloads\healthai_etl_package\data\organisme\organisme5.jpg
+
+et pour la table progression_photo je souhaite que tu donne le before1 et le after1 a une personne et le before2 et le after2 a une autre qui est pas la meme que la premiere 
+
+et la table qualite ca sert a quoi la 
+
+ok et la pour la table seance_entrainement et seance_exercice c'est quoi ce qui les relies les deux la car dans ces deux tables est ce que seance_exercice_id est utiliser dans la table seance_entrainement et dans la seance_entrainement c quoi les colonne  
+seance_id
+utilisateur_id
+source_id cest pas le stg_id de la table stg_import ? 
+lot_id c quoi leur roles la 
+et car la source_id c toujour 2 pourquoi alors que normalement c pas suposer que chaque id utilisateur a ca source_id pour completer et partir sur une des deux comme information 
+
+et dans seance_exercice deja pourquoi pas l'appeler exercice_seance car la on parle d'exercices present dans une seance et pas l'inverce 
+
+et dans la table mesure_sommeil_sante pourquoi on une colonne utilisateur_id et une autre person_id_source c quoi la diff la il me faut un seul id utilisateur nn ?
+
+et pour la table mesure_biometrique comme dab pourquoi on a source_id c quoi et voici on parle de age_source du coup j'aimerais bien que cette age la qui est approprier a un utilisateur conserner sois transformer en date de nessance et sois utiliser pour la date de naissance qui est la colonne presente dans la table utilisateur approprier a ce meme id d'utilisateur et que ca sois coherent
+
+et pour la table journal_alimentaire 
+deja pourquoi les utilisateur_id sont rajouter comme ca sans redandance, il est normale qu'un meme utilisateurid sois utiliser une ou plusieur fois car il peut manger le petit dej le dej le diner a plusieur jours c pas obliger que chaque personne a manger une fois et aussi que le aliment_id sois redendant car un aliment peut etre manger par un utilisateur d'id 1 ou d'id 2 ou d'id 3 ou d'id 4 ou d'id 10 ...
+
+et du coup moi je j'aimerais bien rajouter une table plat qui cera constituer de l'id du plat de l'id_utilisateur qui l'as consommer et de la quantite calorique calculer avec la somme des aliment approprier a ce plat la et la date de consommation et de son type
+
+et j'aimerais bien que tu remplisse aussi les colonnes aliment_nom_libre par rapport a son nom de l'id de l'aliment et une quatite aleatoire de 1 a 4 et du coup dans journal_alimentaire rajouter une colonne id_plat qui sera redendante afin de savoir par rapport a quel plat cette aliment est relier 
+
+
+Et pour la table identite_source_utilisateur je sais pas son utiliter c inutile un peux la on l'enleve ? oui ?
+
+et pour la table enregistrement_brut c quoi son utiliter c inutile nn ? est ce que c demander ?
+
+ducoup deja ce que je vais faire c que je vais supprimer tout les insertion present dans la bdd puis tu me donneras tout les modif que je devrais faire sur la bdd et puis tu me donneras tout les modif a faire sur les fichier python etl pour relancer et voir les changement 
+
+et vrm prend tout ton temp vrm pour avoir un truc correct et comme souhaiter
+vrm prend tout ton temp vrm pour avoir un truc correct et comme souhaiter
